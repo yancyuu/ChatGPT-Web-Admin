@@ -1,3 +1,5 @@
+
+
 <div align="center">
 <img src="./src/assets/openai.svg" style="width:64px;height:64px;margin:0 32px" alt="icon"/>
 
@@ -107,7 +109,7 @@ The key used by Api requests, supporting multiple keys separated by commas (,)
 
 #### Server side
 
-1. Currently, the server is not yet fully developed, so it is currently not open source.
+1. Currently, the server is not yet fully developed, but the server code is included in this repository.
 2. Front end request server's [interface document](https://console-docs.apipost.cn/preview/dcf9a900ac5a1154/00eeb0b3f589d8e6) You can develop according to this interface document.
 
 ## 🎯 Arrange
